@@ -1,0 +1,22 @@
+{
+    "model": "MFCC_LogisticRegression",
+    "seed": 2026,
+    "budget": 100,
+    "best_C": 0.01,
+    "validation_macro_ap": 0.8208619789307479,
+    "thresholds": {
+        "frog_A": 0.4,
+        "frog_B": 0.55,
+        "frog_C": 0.5,
+        "frog_D": 0.45,
+        "frog_E": 0.7000000000000001,
+        "frog_F": 0.5,
+        "frog_G": 0.2,
+        "frog_H": 0.25,
+        "frog_I": 0.15000000000000002
+    },
+    "training_seconds": 19.893559124000603,
+    "train_clips": 28899,
+    "validation_clips": 5075,
+    "train_recordings": 912
+}

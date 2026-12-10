@@ -1,0 +1,49 @@
+{
+  "model": "perch2_linear",
+  "budget_pct": 25,
+  "seed": 2026,
+  "n_train_recordings": 228,
+  "n_train_clips": 7253,
+  "unique_audio_minutes": 203.11666666666667,
+  "selected_l2": 0.01,
+  "selected_epoch": 62,
+  "val_macro_ap": 0.9317076555075281,
+  "val_chance_macro_ap": 0.10668855905532837,
+  "val_ap_per_species": {
+    "SPHSUR": 0.9883651457566052,
+    "BOABIS": 0.9735821135329441,
+    "DENMIN": 0.9126962369319416,
+    "PHYALB": 0.9398399545190685,
+    "BOAALB": 0.9465357799832951,
+    "BOAFAB": 0.9503291583283189,
+    "PHYCUV": 0.8169059605167549,
+    "LEPLAT": 0.9564249484859231,
+    "LEPPOD": 0.9006896015129009
+  },
+  "grid": {
+    "0.0": 0.9233644478976792,
+    "1e-05": 0.9233689014916582,
+    "0.0001": 0.9234371259918023,
+    "0.001": 0.9238770825085525,
+    "0.01": 0.9317076555075281,
+    "0.1": 0.9256723355422616
+  },
+  "train_seconds_selected_config": 6.028614044189453,
+  "train_seconds_incl_tuning_grid": 17.716233253479004,
+  "extraction_seconds_total": 1775.8480124473572,
+  "extraction_seconds_model_only": 1744.7719404697418,
+  "device": "cuda",
+  "species": [
+    "SPHSUR",
+    "BOABIS",
+    "DENMIN",
+    "PHYALB",
+    "BOAALB",
+    "BOAFAB",
+    "PHYCUV",
+    "LEPLAT",
+    "LEPPOD"
+  ],
+  "pred_val": "perch2_seed2026_25pct_val.csv",
+  "pred_test": "perch2_seed2026_25pct_test.csv"
+}

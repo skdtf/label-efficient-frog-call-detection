@@ -1,0 +1,13 @@
+model,budget_percent,one_time_extraction_seconds_shared_across_runs,mean_selected_training_seconds,mean_training_seconds_including_search,hardware,scope
+mfcc,10,16280.975,unavailable,unavailable,unrecorded,Comparable training timings unavailable for the nine verified runs
+mfcc,25,16280.975,unavailable,unavailable,unrecorded,Comparable training timings unavailable for the nine verified runs
+mfcc,100,16280.975,unavailable,unavailable,unrecorded,Comparable training timings unavailable for the nine verified runs
+cnn,10,15918.891,29.825,unavailable,MPS training,Selected run training time
+cnn,25,15918.891,70.240,unavailable,MPS training,Selected run training time
+cnn,100,15918.891,305.250,unavailable,MPS training,Selected run training time
+panns,10,4449.000,unavailable,13.073,Tesla T4 extraction; CUDA training,Six-configuration search; audio read from Drive
+panns,25,4449.000,unavailable,15.467,Tesla T4 extraction; CUDA training,Six-configuration search; audio read from Drive
+panns,100,4449.000,unavailable,49.403,Tesla T4 extraction; CUDA training,Six-configuration search; audio read from Drive
+perch,10,1775.848,2.860,13.480,Tesla T4 extraction; CUDA training,Selected head and search reported separately; locally staged audio
+perch,25,1775.848,5.040,16.660,Tesla T4 extraction; CUDA training,Selected head and search reported separately; locally staged audio
+perch,100,1775.848,16.570,65.850,Tesla T4 extraction; CUDA training,Selected head and search reported separately; locally staged audio

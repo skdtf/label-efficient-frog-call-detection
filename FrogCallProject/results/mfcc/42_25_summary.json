@@ -1,0 +1,55 @@
+{
+    "model": "MFCC_LogisticRegression",
+    "seed": 42,
+    "budget": 25,
+    "train_clips": 7249,
+    "validation_clips": 5075,
+    "num_classifiers": 9,
+    "species": [
+        "frog_A",
+        "frog_B",
+        "frog_C",
+        "frog_D",
+        "frog_E",
+        "frog_F",
+        "frog_G",
+        "frog_H",
+        "frog_I"
+    ],
+    "best_C": 0.01,
+    "validation_macro_ap": 0.7640294045629115,
+    "validation_macro_f1": 0.7333410399470469,
+    "per_species_ap": {
+        "frog_A": 0.9650863801752254,
+        "frog_B": 0.9682347176979805,
+        "frog_C": 0.794956189505814,
+        "frog_D": 0.8306193142963679,
+        "frog_E": 0.8789114342685542,
+        "frog_F": 0.8418504700927982,
+        "frog_G": 0.182006850290392,
+        "frog_H": 0.8753756714171427,
+        "frog_I": 0.5392236133219284
+    },
+    "per_species_f1": {
+        "frog_A": 0.9055240061951472,
+        "frog_B": 0.9109545163356823,
+        "frog_C": 0.7470398277717977,
+        "frog_D": 0.7577639751552795,
+        "frog_E": 0.7788649706457925,
+        "frog_F": 0.8155583437892095,
+        "frog_G": 0.31194151096669376,
+        "frog_H": 0.7818181818181819,
+        "frog_I": 0.5906040268456376
+    },
+    "thresholds": {
+        "frog_A": 0.45,
+        "frog_B": 0.55,
+        "frog_C": 0.4,
+        "frog_D": 0.35000000000000003,
+        "frog_E": 0.45,
+        "frog_F": 0.35000000000000003,
+        "frog_G": 0.1,
+        "frog_H": 0.3,
+        "frog_I": 0.25
+    }
+}

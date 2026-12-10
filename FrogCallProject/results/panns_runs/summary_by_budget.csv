@@ -1,0 +1,6 @@
+,test_macro_ap,test_macro_ap,test_macro_f1,test_macro_f1
+,mean,std,mean,std
+budget_pct,,,,
+10,0.568,0.034,0.668,0.018
+25,0.731,0.017,0.736,0.002
+100,0.837,0.003,0.785,0.001

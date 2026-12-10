@@ -1,0 +1,41 @@
+{
+  "model": "Perch 2.0 (ONNX, frozen)",
+  "onnx_repo": "Calotriton/perch-v2-onnx",
+  "onnx_file": "perch_v2.onnx",
+  "onnx_sha256": "bf0c8467a924cb074663970ca4a0ab1e143602121930209657d0dff5d5cefa1f",
+  "onnx_sha_matches_card": true,
+  "input_name": "inputs",
+  "embedding_output": "embedding",
+  "dim": 1536,
+  "target_sr": 32000,
+  "clip_sec": 3.0,
+  "pad_sec_each_end": 1.0,
+  "window_samples": 160000,
+  "padding": "zeros (1 s each end), then per-window mean removal + peak scale",
+  "peak_target": 0.25,
+  "resample": "scipy.signal.resample_poly (polyphase)",
+  "mono": "channel mean",
+  "native_sample_rates": {
+    "22050": 51069
+  },
+  "n_clips_native_duration_not_3s": 0,
+  "providers": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "device": "Tesla T4",
+  "batch_size": 32,
+  "n_clips": 51069,
+  "manifest_file": "manifest_fixed.csv",
+  "manifest_sha256": "ac48bd626f6665df229c485aa74e773ceb1f53489875e645ccf88f62ccaad1c6",
+  "extraction_seconds_total_incl_audio_loading": 1775.8480124473572,
+  "extraction_seconds_model_only": 1744.7719404697418,
+  "lib_versions": {
+    "onnxruntime": "1.32.0",
+    "numpy": "2.4.6",
+    "soundfile": "0.14.0",
+    "torch": "2.14.1+cu130",
+    "python": "3.13.16"
+  },
+  "note": "times are summed over shards, so they stay valid across resumed sessions; audio was staged to local disk first"
+}

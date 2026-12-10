@@ -1,0 +1,4 @@
+budget_percent,head_train_s_selected,head_train_s_with_grid,extraction_s_one_off_shared,extraction_s_model_only,all_3_seeds_head_s_with_grid
+10,2.86,13.48,1775.85,1744.77,40.45
+25,5.04,16.66,1775.85,1744.77,49.99
+100,16.57,65.85,1775.85,1744.77,197.56

@@ -1,0 +1,13 @@
+{
+    "sr": 32000,
+    "n_mfcc": 40,
+    "n_fft": 1024,
+    "hop_length": 320,
+    "n_mels": 64,
+    "mono": true,
+    "aggregation": [
+        "mean",
+        "std"
+    ],
+    "librosa_version": "0.11.0"
+}
