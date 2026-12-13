@@ -1,0 +1,5 @@
+model,training_recordings,one_time_extraction_hours,mean_selected_training_seconds,mean_training_seconds_including_search,hardware,scope
+mfcc,912,4.522,unreported,unreported,unrecorded,No comparable three-seed training mean for the verified nine-species runs.
+cnn,912,4.422,305.250,unreported,MPS training,Training epochs only. Validation timed separately.
+panns,912,1.236,unreported,49.403,Tesla T4 extraction; CUDA training,Six-configuration grid total. The selected fit is unverified.
+perch,912,0.493,16.575,65.854,Tesla T4 extraction; CUDA training,Selected linear head. Grid includes the selected fit.

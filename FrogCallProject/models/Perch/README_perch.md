@@ -55,31 +55,11 @@ already exists are skipped, so re-running does not overwrite finished work.
 
 ## PHYCUV test example
 
-One true PHYCUV clip from the **test** split, produced by the "PHYCUV test example" cell
-(set `RUN_PHYCUV_EXAMPLE = True`). Output folder: `results/perch/example_phycuv_test/`.
+The automatic selection rule chooses the test clip with the highest Perch score among the 209 clips labeled only with PHYCUV. At seed 42 and the full training budget this gives **SAMPLE_29788.wav**, site INCT41, recording `INCT41_20200207_220000`, seconds 36–39. The true label for PHYCUV (`frog_G`) is 1. Perch scored 0.99996626 against a validation threshold of 0.25.
 
-| Field | Value |
-|---|---|
-| clip_id | `<fill in from example.json>` |
-| Species / true label | PHYCUV (`frog_G`) = **1** |
-| Split | test |
-| Seed / budget | **42 / 100 %** |
-| Recording, window | `<fill in from example.json>` |
+[Four model scores and thresholds](../../../Frog_Project_Audit/test_example_PHYCUV.csv) · [All nine species](../../../Frog_Project_Audit/test_example_all_species.csv)
 
-| File | Contents |
-|---|---|
-| `<clip_id>` (a `.wav`) | the original audio clip, named by `clip_id` |
-| `<clip_id stem>_perch_input_32k_5s.wav` | the exact 5 s, 32 kHz window fed to Perch |
-| `<clip_id stem>_spectrogram.png` | spectrogram of the clip and of the Perch input, padding marked |
-| `<clip_id stem>_predictions_all_models.csv` | this clip, all nine species, every model: score, threshold, predicted label, run_id |
-| `example.json` | clip_id, true label, seed, budget, recording, start/end seconds, run IDs |
-
-**Matching the clip to the four models' predictions**
-
-1. The join key is `clip_id`. It is **not** the audio file name (the file is `<recording>_<start>_<end>.wav`); look up the clip's row in `manifest_fixed.csv` to get from one to the other.
-2. For each model, open `FrogCallProject/shared_evaluation/<model>/<run_id>/test_predictions.csv` (the run folder ending in `seed42_budget100`),
-   take the row with this `clip_id`, and read column `frog_G`. That folder's `thresholds.json` holds the threshold for `frog_G`; predicted present means `score >= threshold`.
-3. `<clip_id stem>_predictions_all_models.csv` already has this join done for all nine species.
+Run `python Frog_Project_Audit/verify_results.py` from the repository root to rebuild the comparison. It looks up the manifest by clip ID, handles each model’s score format, and refits cutoffs on validation. The notebook also has an optional audio and spectrogram export cell that expects the original audio and per-model evaluator directories.
 
 | frog_A | frog_B | frog_C | frog_D | frog_E | frog_F | frog_G | frog_H | frog_I |
 |---|---|---|---|---|---|---|---|---|

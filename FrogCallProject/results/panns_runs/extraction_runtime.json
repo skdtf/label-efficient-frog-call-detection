@@ -1,0 +1,13 @@
+{
+  "step": "14_extract_cnn10_embeddings",
+  "wall_time_s": 4449,
+  "wall_time_hms": "1:14:09",
+  "n_clips": 51069,
+  "batches": 798,
+  "batch_size": 64,
+  "num_workers": 4,
+  "gpu": "Tesla T4",
+  "audio_source": "Google Drive (I/O-bound, ~5.6 s per batch)",
+  "failed_loads": 0,
+  "recorded": "2026-11-15T01:03:44"
+}

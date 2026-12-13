@@ -1,0 +1,11 @@
+{
+  "train": {
+    "clips": 28899,
+    "extraction_seconds": 15873.758421615998
+  },
+  "val": {
+    "clips": 5075,
+    "extraction_seconds": 9.29772508399401
+  },
+  "shared_extraction_seconds": 15883.056146699992
+}
