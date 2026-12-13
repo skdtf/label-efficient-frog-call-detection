@@ -102,7 +102,7 @@ For training, start with the [AnuraSet release](https://zenodo.org/records/83425
 | :- | :- | -: | -: | -: |
 | [MFCC + LR](MFCC.ipynb) | Mean and SD of 40 coefficients, nine logistic regressions | 4.52 h | Unreported | Unreported |
 | [Scratch CNN](CNN.ipynb) | 64 log-mel bins, three convolutional blocks, global pooling | 4.42 h | 305.25 s | Unreported |
-| [PANNs CNN10](FrogCallProject/models/panns) | Frozen 512-dimensional embedding, linear head | 1.24 h | Unverified | 49.40 s |
+| [PANNs CNN10](FrogCallProject/models/panns) | Frozen 512-dimensional embedding, linear head | 1.24 h | 4.95 s | 49.40 s |
 | [Perch 2.0](FrogCallProject/models/Perch/perch2_pipeline.ipynb) | 32 kHz mono, one second of padding on each side, frozen 1,536-dimensional embedding | 0.49 h | 16.57 s | 65.85 s |
 
 Fitting and search times are per-seed means at 912 training recordings. Search includes the selected fit. Hardware and audio access differed by pipeline. The PANNs logs support the six-configuration search total. The poster's separate five-second fit awaits confirmation.
