@@ -25,6 +25,19 @@ Perch led on both metrics at every budget. The benefit varied by species. At ful
 
 [Means and standard deviations](Frog_Project_Audit/Final_test_comparison.csv) · [Per-species scores and thresholds](Frog_Project_Audit/recomputed_species.csv) · [Validation and test scores](Frog_Project_Audit/all_runs.csv)
 
+### Scratch CNN checkpoint selection
+
+At the full budget (912 training recordings, seed 42), validation macro AP peaked at **0.878 in epoch 19** and fell to 0.865 in epoch 20. The selected checkpoint scored **0.853 on the test set** for this seed. The three-seed test mean was 0.852.
+
+<details>
+<summary>View the 20-epoch validation curve</summary>
+
+![Scratch CNN validation macro AP by epoch, with epoch 19 selected](Frog_Project_Audit/scratch_cnn_validation_macro_ap.webp)
+
+[Epoch log](FrogCallProject/results/cnn/logmel64_296e30b15687a225/seed42_budget100/history.csv) · [Figure caption](Frog_Project_Audit/scratch_cnn_validation_macro_ap.txt)
+
+</details>
+
 ### One clip, four decisions
 
 At site INCT41, the 36–39 second window of recording `INCT41_20200207_220000` has one annotated target, *Physalaemus cuvieri* (PHYCUV). All scores below use **seed 42 and 912 training recordings**.

@@ -1,0 +1,1 @@
+The scratch CNN takes 64-bin log-mel spectrograms as input and learns features through three convolutional blocks with 16, 32, and 64 channels. At the 100% training budget (seed 42), we selected the epoch 19 checkpoint because it achieved the highest validation macro average precision across the nine species (0.878).
